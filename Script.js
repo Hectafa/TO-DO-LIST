@@ -12,8 +12,8 @@ function addTask() {
 
     const li = document.createElement("li"); //Crea un elemento li
     li.innerHTML = ` 
-    <span onclick ="completeTask(this)">${taskText}</span> 
-    <div className = "task-buttons"> 
+    <span onclick="completeTask(this)">${taskText}</span> 
+    <div className="task-buttons"> 
         <button onclick="deleteTask(this)">Delete</button> 
         <button onclick="editTask(this)">Edit</button> 
     </div>
